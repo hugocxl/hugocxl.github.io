@@ -21,3 +21,4 @@ User-agent: MistralAI-User
 Allow: /
 
 Sitemap: https://hugocxl.github.io/react-echarts/sitemap.xml
+Sitemap: https://hugocxl.github.io/tab/sitemap.xml
